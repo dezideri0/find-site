@@ -18,7 +18,7 @@
                 required
                 autofocus
                 autocomplete="email"
-                placeholder="email@example.com"
+                placeholder="email@exemplo.com"
             />
 
             <!-- Password -->
@@ -33,11 +33,7 @@
                     viewable
                 />
 
-                @if (Route::has('password.request'))
-                    <flux:link class="absolute top-0 text-sm end-0" :href="route('password.request')" wire:navigate>
-                        {{ __('Forgot your password?') }}
-                    </flux:link>
-                @endif
+               
             </div>
 
             <!-- Remember Me -->
