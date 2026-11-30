@@ -1,5 +1,6 @@
 <x-find-layout titulo="Início">
     <section class="hero">
+        <img class="hero-logo" src="/logo-find.png" alt="FIND">
         <h1>Descubra Pinhais jogando</h1>
         <p class="sub">O FIND é uma caça ao tesouro urbana: leia QR Codes em pontos turísticos, resolva charadas e ganhe XP e medalhas.</p>
         <div class="botoes">
